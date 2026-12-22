@@ -1,0 +1,742 @@
+﻿Ref;Pad;Funktion;Netz;Status;Grundlage
+J10;1;3V3;-;NC;TDS + FW
+J10;2;IO1;ASIC_RST;belegt;TDS + FW
+J10;3;IO2;LAN_IRQ;belegt;TDS + FW
+J10;4;IO3;-;NC;TDS + FW
+J10;5;IO10;LAN_CS;belegt;TDS + FW
+J10;6;IO11;SPI_MOSI;belegt;TDS + FW
+J10;7;IO12;SPI_SCK;belegt;TDS + FW
+J10;8;IO13;SPI_MISO;belegt;TDS + FW
+J10;9;A09;-;NC;TDS + FW
+J10;10;A10;-;NC;TDS + FW
+J10;11;GND;GND;belegt;TDS + FW
+J10;12;5V;MOD_5V;belegt;TDS + FW
+J11;1;GND;GND;belegt;TDS + FW
+J11;2;GND;GND;belegt;TDS + FW
+J11;3;IO43;SCL;belegt;TDS + FW
+J11;4;IO44;SDA;belegt;TDS + FW
+J11;5;IO18;UART_RX;belegt;TDS + FW
+J11;6;IO17;UART_TX;belegt;TDS + FW
+J11;7;IO21;EN_LDO;belegt;TDS + FW
+J11;8;IO16;RGB_IO;belegt;TDS + FW
+J11;9;B09;-;NC;TDS + FW
+J11;10;GND;GND;belegt;TDS + FW
+J11;11;GND;GND;belegt;TDS + FW
+J11;12;3V3;-;NC;TDS + FW
+J12;1;5V;AUX5;belegt;Vorlage + A1 + Datenblatt
+J12;2;DIN;RGB_DIN;belegt;Vorlage + A1 + Datenblatt
+J12;3;GND;GND;belegt;Vorlage + A1 + Datenblatt
+M1;1;GND;GND;belegt;Vorlage + A1 + Datenblatt
+M1;2;V+;VIN12;belegt;Vorlage + A1 + Datenblatt
+M1;3;TACH;TACH1;belegt;Vorlage + A1 + Datenblatt
+M1;4;PWM;PWM1;belegt;Vorlage + A1 + Datenblatt
+M2;1;GND;GND;belegt;Vorlage + A1 + Datenblatt
+M2;2;V+;VIN12;belegt;Vorlage + A1 + Datenblatt
+M2;3;TACH;TACH2;belegt;Vorlage + A1 + Datenblatt
+M2;4;PWM;PWM2;belegt;Vorlage + A1 + Datenblatt
+M3;1;GND;GND;belegt;Vorlage + A1 + Datenblatt
+M3;2;V+;VIN12;belegt;Vorlage + A1 + Datenblatt
+M3;3;TACH;-;NC;Vorlage + A1 + Datenblatt
+M3;4;PWM;PWM1;belegt;Vorlage + A1 + Datenblatt
+U36;1;SDA;SDA;belegt;Vorlage + FW + MC + Familie
+U36;2;SCL;SCL;belegt;Vorlage + FW + MC + Familie
+U36;3;VDD;3V3;belegt;Vorlage + FW + MC + Familie
+U36;4;GND;GND;belegt;Vorlage + FW + MC + Familie
+U36;5;PWM1;PWM1;belegt;Vorlage + FW + MC + Familie
+U36;6;TACH1;TACH1;belegt;Vorlage + FW + MC + Familie
+U36;7;PWM2;PWM2;belegt;Vorlage + FW + MC + Familie
+U36;8;TACH2;TACH2;belegt;Vorlage + FW + MC + Familie
+U36;9;CLK;FAN_CFG;belegt;Vorlage + FW + MC + Familie
+U36;10;ALERT;-;NC;Vorlage + FW + MC + Familie
+U37;1;SCL;SCL;belegt;Vorlage + A1 + Datenblatt
+U37;2;GND;GND;belegt;Vorlage + A1 + Datenblatt
+U37;3;ALERT;-;NC;Vorlage + A1 + Datenblatt
+U37;4;A0;GND;belegt;Vorlage + A1 + Datenblatt
+U37;5;V+;3V3;belegt;Vorlage + A1 + Datenblatt
+U37;6;SDA;SDA;belegt;Vorlage + A1 + Datenblatt
+C88;1;1;3V3;belegt;Vorlage + OSM
+C88;2;2;GND;belegt;Vorlage + OSM
+U38;1;SCL;SCL;belegt;Vorlage + A1 + Datenblatt
+U38;2;GND;GND;belegt;Vorlage + A1 + Datenblatt
+U38;3;ALERT;-;NC;Vorlage + A1 + Datenblatt
+U38;4;A0;3V3;belegt;Vorlage + A1 + Datenblatt
+U38;5;V+;3V3;belegt;Vorlage + A1 + Datenblatt
+U38;6;SDA;SDA;belegt;Vorlage + A1 + Datenblatt
+C87;1;1;3V3;belegt;Vorlage + OSM
+C87;2;2;GND;belegt;Vorlage + OSM
+C103;1;1;3V3;belegt;Vorlage + OSM
+C103;2;2;GND;belegt;Vorlage + OSM
+R201;1;1;3V3;belegt;OSM
+R201;2;2;SDA;belegt;OSM
+R202;1;1;3V3;belegt;OSM
+R202;2;2;SCL;belegt;OSM
+R33;1;1;3V3;belegt;OSM
+R33;2;2;TACH1;belegt;OSM
+R35;1;1;3V3;belegt;OSM
+R35;2;2;TACH2;belegt;OSM
+U2;1;TXN;TX_N;belegt;Vorlage + A1 + Datenblatt
+U2;2;TXP;TX_P;belegt;Vorlage + A1 + Datenblatt
+U2;3;AGND;GND;belegt;Vorlage + A1 + Datenblatt
+U2;4;AVDD;LAN_AV;belegt;Vorlage + A1 + Datenblatt
+U2;5;RXN;RX_N;belegt;Vorlage + A1 + Datenblatt
+U2;6;RXP;RX_P;belegt;Vorlage + A1 + Datenblatt
+U2;7;DNC;-;NC;Vorlage + A1 + Datenblatt
+U2;8;AVDD;LAN_AV;belegt;Vorlage + A1 + Datenblatt
+U2;9;AGND;GND;belegt;Vorlage + A1 + Datenblatt
+U2;10;EXRES1;EXRES;belegt;Vorlage + A1 + Datenblatt
+U2;11;AVDD;LAN_AV;belegt;Vorlage + A1 + Datenblatt
+U2;12;NC;-;NC;Vorlage + A1 + Datenblatt
+U2;13;NC;-;NC;Vorlage + A1 + Datenblatt
+U2;14;AGND;GND;belegt;Vorlage + A1 + Datenblatt
+U2;15;AVDD;LAN_AV;belegt;Vorlage + A1 + Datenblatt
+U2;16;AGND;GND;belegt;Vorlage + A1 + Datenblatt
+U2;17;AVDD;LAN_AV;belegt;Vorlage + A1 + Datenblatt
+U2;18;VBG;-;NC;Vorlage + A1 + Datenblatt
+U2;19;AGND;GND;belegt;Vorlage + A1 + Datenblatt
+U2;20;TOCAP;TOCAP;belegt;Vorlage + A1 + Datenblatt
+U2;21;AVDD;LAN_AV;belegt;Vorlage + A1 + Datenblatt
+U2;22;1V2O;ETH12;belegt;Vorlage + A1 + Datenblatt
+U2;23;RSVD;GND;belegt;Vorlage + A1 + Datenblatt
+U2;24;SPDLED;-;NC;Vorlage + A1 + Datenblatt
+U2;25;LINKLED;LED_L;belegt;Vorlage + A1 + Datenblatt
+U2;26;DUPLED;-;NC;Vorlage + A1 + Datenblatt
+U2;27;ACTLED;LED_A;belegt;Vorlage + A1 + Datenblatt
+U2;28;VDD;3V3;belegt;Vorlage + A1 + Datenblatt
+U2;29;GND;GND;belegt;Vorlage + A1 + Datenblatt
+U2;30;XI;XI;belegt;Vorlage + A1 + Datenblatt
+U2;31;XO;XO;belegt;Vorlage + A1 + Datenblatt
+U2;32;SCSn;LAN_CS;belegt;Vorlage + A1 + Datenblatt
+U2;33;SCLK;SPI_SCK;belegt;Vorlage + A1 + Datenblatt
+U2;34;MISO;SPI_MISO;belegt;Vorlage + A1 + Datenblatt
+U2;35;MOSI;SPI_MOSI;belegt;Vorlage + A1 + Datenblatt
+U2;36;INTn;LAN_IRQ;belegt;Vorlage + A1 + Datenblatt
+U2;37;RSTn;LAN_RST;belegt;Vorlage + A1 + Datenblatt
+U2;38;RSVD;-;NC;Vorlage + A1 + Datenblatt
+U2;39;RSVD;-;NC;Vorlage + A1 + Datenblatt
+U2;40;RSVD;-;NC;Vorlage + A1 + Datenblatt
+U2;41;RSVD;-;NC;Vorlage + A1 + Datenblatt
+U2;42;RSVD;-;NC;Vorlage + A1 + Datenblatt
+U2;43;PMODE2;PM2;belegt;Vorlage + A1 + Datenblatt
+U2;44;PMODE1;PM1;belegt;Vorlage + A1 + Datenblatt
+U2;45;PMODE0;PM0;belegt;Vorlage + A1 + Datenblatt
+U2;46;NC;-;NC;Vorlage + A1 + Datenblatt
+U2;47;NC;-;NC;Vorlage + A1 + Datenblatt
+U2;48;AGND;GND;belegt;Vorlage + A1 + Datenblatt
+J2;1;TD+;TX_P;belegt;Vorlage + A1 + Datenblatt
+J2;2;TD-;TX_N;belegt;Vorlage + A1 + Datenblatt
+J2;3;RD+;RJ_P;belegt;Vorlage + A1 + Datenblatt
+J2;4;TCT;TCT;belegt;Vorlage + A1 + Datenblatt
+J2;5;RCT;-;NC;Vorlage + A1 + Datenblatt
+J2;6;RD-;RJ_N;belegt;Vorlage + A1 + Datenblatt
+J2;7;NC;-;NC;Vorlage + A1 + Datenblatt
+J2;8;CHS;GND;belegt;Vorlage + A1 + Datenblatt
+J2;9;LED_G+;3V3;belegt;Vorlage + A1 + Datenblatt
+J2;10;LED_G-;LED_G;belegt;Vorlage + A1 + Datenblatt
+J2;11;LED_Y-;LED_Y;belegt;Vorlage + A1 + Datenblatt
+J2;12;LED_Y+;3V3;belegt;Vorlage + A1 + Datenblatt
+J2;13;SHIELD;SHIELD;belegt;Vorlage + A1 + Datenblatt
+X1;1;X1;XI;belegt;Vorlage + WIZ
+X1;2;CASE;GND;belegt;Vorlage + WIZ
+X1;3;X2;XO;belegt;Vorlage + WIZ
+X1;4;CASE;GND;belegt;Vorlage + WIZ
+R12;1;1;TX_P;belegt;Vorlage + WIZ + HR
+R12;2;2;LAN_AV;belegt;Vorlage + WIZ + HR
+R11;1;1;TX_N;belegt;Vorlage + WIZ + HR
+R11;2;2;LAN_AV;belegt;Vorlage + WIZ + HR
+R20;1;1;TCT;belegt;Vorlage + WIZ + HR
+R20;2;2;LAN_AV;belegt;Vorlage + WIZ + HR
+C57;1;1;TCT;belegt;Vorlage + WIZ + HR
+C57;2;2;GND;belegt;Vorlage + WIZ + HR
+C55;1;1;RX_P;belegt;Vorlage + WIZ + HR
+C55;2;2;RJ_P;belegt;Vorlage + WIZ + HR
+C53;1;1;RX_N;belegt;Vorlage + WIZ + HR
+C53;2;2;RJ_N;belegt;Vorlage + WIZ + HR
+R28;1;1;RX_P;belegt;Vorlage + WIZ + HR
+R28;2;2;RX_CM;belegt;Vorlage + WIZ + HR
+R27;1;1;RX_N;belegt;Vorlage + WIZ + HR
+R27;2;2;RX_CM;belegt;Vorlage + WIZ + HR
+C56;1;1;RX_CM;belegt;Vorlage + WIZ + HR
+C56;2;2;GND;belegt;Vorlage + WIZ + HR
+R23;1;1;EXRES;belegt;Vorlage + WIZ + HR
+R23;2;2;GND;belegt;Vorlage + WIZ + HR
+R4;1;1;LED_G;belegt;Vorlage + WIZ + HR
+R4;2;2;LED_L;belegt;Vorlage + WIZ + HR
+R7;1;1;LED_Y;belegt;Vorlage + WIZ + HR
+R7;2;2;LED_A;belegt;Vorlage + WIZ + HR
+C205;1;1;SHIELD;belegt;WIZ + HR
+C205;2;2;GND;belegt;WIZ + HR
+FB1;1;1;3V3;belegt;Vorlage + WIZ
+FB1;2;2;LAN_AV;belegt;Vorlage + WIZ
+C38;1;1;LAN_AV;belegt;Vorlage + WIZ
+C38;2;2;GND;belegt;Vorlage + WIZ
+C46;1;1;LAN_AV;belegt;Vorlage + WIZ
+C46;2;2;GND;belegt;Vorlage + WIZ
+C48;1;1;LAN_AV;belegt;Vorlage + WIZ
+C48;2;2;GND;belegt;Vorlage + WIZ
+C58;1;1;LAN_AV;belegt;Vorlage + WIZ
+C58;2;2;GND;belegt;Vorlage + WIZ
+C49;1;1;LAN_AV;belegt;Vorlage + WIZ
+C49;2;2;GND;belegt;Vorlage + WIZ
+C52;1;1;LAN_AV;belegt;Vorlage + WIZ
+C52;2;2;GND;belegt;Vorlage + WIZ
+C41;1;1;LAN_AV;belegt;WIZ
+C41;2;2;GND;belegt;WIZ
+C43;1;1;ETH12;belegt;Vorlage + WIZ
+C43;2;2;GND;belegt;Vorlage + WIZ
+C44;1;1;TOCAP;belegt;Vorlage + WIZ
+C44;2;2;GND;belegt;Vorlage + WIZ
+C51;1;1;3V3;belegt;Vorlage + WIZ
+C51;2;2;GND;belegt;Vorlage + WIZ
+C40;1;1;3V3;belegt;Vorlage + WIZ
+C40;2;2;GND;belegt;Vorlage + WIZ
+R14;1;1;XI;belegt;WIZ
+R14;2;2;XO;belegt;WIZ
+C62;1;1;XI;belegt;Vorlage + WIZ
+C62;2;2;GND;belegt;Vorlage + WIZ
+C64;1;1;XO;belegt;Vorlage + WIZ
+C64;2;2;GND;belegt;Vorlage + WIZ
+R211;1;1;PM0;belegt;OSM
+R211;2;2;3V3;belegt;OSM
+R212;1;1;PM1;belegt;OSM
+R212;2;2;3V3;belegt;OSM
+R213;1;1;PM2;belegt;OSM
+R213;2;2;3V3;belegt;OSM
+U101;1;PGD;GND;belegt;FW + TI + A1
+U101;2;SDA;SDA;belegt;FW + TI + A1
+U101;3;SCL;SCL;belegt;FW + TI + A1
+U101;4;BP1V5;BP1;belegt;FW + TI + A1
+U101;5;DRTN;DR1;belegt;FW + TI + A1
+U101;6;ALERT;ALERT1;belegt;FW + TI + A1
+U101;7;BOOT;BOOT1;belegt;FW + TI + A1
+U101;8;SW;SW1;belegt;FW + TI + A1
+U101;9;SW;SW1;belegt;FW + TI + A1
+U101;10;SW;SW1;belegt;FW + TI + A1
+U101;11;SW;SW1;belegt;FW + TI + A1
+U101;12;SW;SW1;belegt;FW + TI + A1
+U101;13;PGND;GND;belegt;FW + TI + A1
+U101;14;PGND;GND;belegt;FW + TI + A1
+U101;15;PGND;GND;belegt;FW + TI + A1
+U101;16;PGND;GND;belegt;FW + TI + A1
+U101;17;PGND;GND;belegt;FW + TI + A1
+U101;18;PGND;GND;belegt;FW + TI + A1
+U101;19;PGND;GND;belegt;FW + TI + A1
+U101;20;PGND;GND;belegt;FW + TI + A1
+U101;21;PVIN;VIN12;belegt;FW + TI + A1
+U101;22;PVIN;VIN12;belegt;FW + TI + A1
+U101;23;PVIN;VIN12;belegt;FW + TI + A1
+U101;24;PVIN;VIN12;belegt;FW + TI + A1
+U101;25;PVIN;VIN12;belegt;FW + TI + A1
+U101;26;AVIN;AVIN1;belegt;FW + TI + A1
+U101;27;EN;VR_EN;belegt;FW + TI + A1
+U101;28;VDD5;REG1;belegt;FW + TI + A1
+U101;29;MSEL2;-;NC;FW + TI + A1
+U101;30;VSEL;VSEL_A;belegt;FW + TI + A1
+U101;31;ADRSEL;-;NC;FW + TI + A1
+U101;32;MSEL1;MSEL_A;belegt;FW + TI + A1
+U101;33;VOSNS;SENSE_P;belegt;FW + TI + A1
+U101;34;GOSNS;SENSE_N;belegt;FW + TI + A1
+U101;35;VSHARE;SHARE;belegt;FW + TI + A1
+U101;36;NC;GND;belegt;FW + TI + A1
+U101;37;AGND;GND;belegt;FW + TI + A1
+U101;38;SYNC;SYNC;belegt;FW + TI + A1
+U101;39;BCX_CLK;BCX_CLK;belegt;FW + TI + A1
+U101;40;BCX_DAT;BCX_DAT;belegt;FW + TI + A1
+U101;41;EP;GND;belegt;FW + TI + A1
+L1;1;SW;SW1;belegt;Coilcraft + A1
+L1;2;OUT;CORE;belegt;Coilcraft + A1
+C310;1;1;BOOT1;belegt;Q7
+C310;2;2;SW1;belegt;Q7
+C311;1;1;BP1;belegt;Q7
+C311;2;2;DR1;belegt;Q7
+C312;1;1;GND;belegt;Q7
+C312;2;2;AVIN1;belegt;Q7
+C313;1;1;GND;belegt;Q7
+C313;2;2;REG1;belegt;Q7
+R314;1;1;VIN12;belegt;Q7
+R314;2;2;AVIN1;belegt;Q7
+C315;1;1;GND;belegt;TI + OSM
+C315;2;2;SHARE;belegt;TI + OSM
+C317;1;1;SW1;belegt;Q7
+C317;2;2;SNUB1;belegt;Q7
+R318;1;1;SNUB1;belegt;Q7
+R318;2;2;GND;belegt;Q7
+C22;1;1;VIN12;belegt;Vorlage + Q7
+C22;2;2;GND;belegt;Vorlage + Q7
+C23;1;1;VIN12;belegt;Vorlage + Q7
+C23;2;2;GND;belegt;Vorlage + Q7
+C24;1;1;VIN12;belegt;Vorlage + Q7
+C24;2;2;GND;belegt;Vorlage + Q7
+C10;1;1;CORE;belegt;Vorlage + Q7
+C10;2;2;GND;belegt;Vorlage + Q7
+C11;1;1;CORE;belegt;Vorlage + Q7
+C11;2;2;GND;belegt;Vorlage + Q7
+C9;1;1;CORE;belegt;Vorlage + Q7
+C9;2;2;GND;belegt;Vorlage + Q7
+C14;1;1;CORE;belegt;Vorlage + Q7
+C14;2;2;GND;belegt;Vorlage + Q7
+C13;1;1;CORE;belegt;Vorlage + Q7
+C13;2;2;GND;belegt;Vorlage + Q7
+C12;1;1;CORE;belegt;Vorlage + Q7
+C12;2;2;GND;belegt;Vorlage + Q7
+C68;1;1;CORE;belegt;Vorlage + A1 + Datenblatt
+C68;2;2;GND;belegt;Vorlage + A1 + Datenblatt
+U102;1;PGD;GND;belegt;FW + TI + A1
+U102;2;SDA_OFF;GND;belegt;FW + TI + A1
+U102;3;SCL;GND;belegt;FW + TI + A1
+U102;4;BP1V5;BP2;belegt;FW + TI + A1
+U102;5;DRTN;DR2;belegt;FW + TI + A1
+U102;6;ALERT;GND;belegt;FW + TI + A1
+U102;7;BOOT;BOOT2;belegt;FW + TI + A1
+U102;8;SW;SW2;belegt;FW + TI + A1
+U102;9;SW;SW2;belegt;FW + TI + A1
+U102;10;SW;SW2;belegt;FW + TI + A1
+U102;11;SW;SW2;belegt;FW + TI + A1
+U102;12;SW;SW2;belegt;FW + TI + A1
+U102;13;PGND;GND;belegt;FW + TI + A1
+U102;14;PGND;GND;belegt;FW + TI + A1
+U102;15;PGND;GND;belegt;FW + TI + A1
+U102;16;PGND;GND;belegt;FW + TI + A1
+U102;17;PGND;GND;belegt;FW + TI + A1
+U102;18;PGND;GND;belegt;FW + TI + A1
+U102;19;PGND;GND;belegt;FW + TI + A1
+U102;20;PGND;GND;belegt;FW + TI + A1
+U102;21;PVIN;VIN12;belegt;FW + TI + A1
+U102;22;PVIN;VIN12;belegt;FW + TI + A1
+U102;23;PVIN;VIN12;belegt;FW + TI + A1
+U102;24;PVIN;VIN12;belegt;FW + TI + A1
+U102;25;PVIN;VIN12;belegt;FW + TI + A1
+U102;26;AVIN;AVIN2;belegt;FW + TI + A1
+U102;27;EN;VR_EN;belegt;FW + TI + A1
+U102;28;VDD5;REG2;belegt;FW + TI + A1
+U102;29;MSEL2;GND;belegt;FW + TI + A1
+U102;30;VSEL;GND;belegt;FW + TI + A1
+U102;31;ADRSEL;GND;belegt;FW + TI + A1
+U102;32;MSEL1;GND;belegt;FW + TI + A1
+U102;33;VOSNS;-;NC;FW + TI + A1
+U102;34;GOSNS;GOS2;belegt;FW + TI + A1
+U102;35;VSHARE;SHARE;belegt;FW + TI + A1
+U102;36;NC;GND;belegt;FW + TI + A1
+U102;37;AGND;GND;belegt;FW + TI + A1
+U102;38;SYNC;SYNC;belegt;FW + TI + A1
+U102;39;BCX_CLK;BCX_CLK;belegt;FW + TI + A1
+U102;40;BCX_DAT;BCX_DAT;belegt;FW + TI + A1
+U102;41;EP;GND;belegt;FW + TI + A1
+L2;1;SW;SW2;belegt;Coilcraft + A1
+L2;2;OUT;CORE;belegt;Coilcraft + A1
+C320;1;1;BOOT2;belegt;Q7
+C320;2;2;SW2;belegt;Q7
+C321;1;1;BP2;belegt;Q7
+C321;2;2;DR2;belegt;Q7
+C322;1;1;GND;belegt;Q7
+C322;2;2;AVIN2;belegt;Q7
+C323;1;1;GND;belegt;Q7
+C323;2;2;REG2;belegt;Q7
+R324;1;1;VIN12;belegt;Q7
+R324;2;2;AVIN2;belegt;Q7
+C325;1;1;GND;belegt;TI + OSM
+C325;2;2;SHARE;belegt;TI + OSM
+C327;1;1;SW2;belegt;Q7
+C327;2;2;SNUB2;belegt;Q7
+R328;1;1;SNUB2;belegt;Q7
+R328;2;2;GND;belegt;Q7
+C1;1;1;VIN12;belegt;Vorlage + Q7
+C1;2;2;GND;belegt;Vorlage + Q7
+C2;1;1;VIN12;belegt;Vorlage + Q7
+C2;2;2;GND;belegt;Vorlage + Q7
+C3;1;1;VIN12;belegt;Vorlage + Q7
+C3;2;2;GND;belegt;Vorlage + Q7
+C35;1;1;CORE;belegt;Vorlage + Q7
+C35;2;2;GND;belegt;Vorlage + Q7
+C34;1;1;CORE;belegt;Vorlage + Q7
+C34;2;2;GND;belegt;Vorlage + Q7
+C32;1;1;CORE;belegt;Vorlage + Q7
+C32;2;2;GND;belegt;Vorlage + Q7
+C30;1;1;CORE;belegt;Vorlage + Q7
+C30;2;2;GND;belegt;Vorlage + Q7
+C31;1;1;CORE;belegt;Vorlage + Q7
+C31;2;2;GND;belegt;Vorlage + Q7
+C33;1;1;CORE;belegt;Vorlage + Q7
+C33;2;2;GND;belegt;Vorlage + Q7
+C301;1;1;CORE;belegt;Vorlage
+C301;2;2;GND;belegt;Vorlage
+R340;1;1;CORE;belegt;Q7
+R340;2;2;SENSE_P;belegt;Q7
+R341;1;1;GND;belegt;Q7
+R341;2;2;SENSE_N;belegt;Q7
+C342;1;1;SENSE_P;belegt;Q7
+C342;2;2;SENSE_N;belegt;Q7
+R343;1;1;BP2;belegt;TI + A1
+R343;2;2;GOS2;belegt;TI + A1
+U21;1;VDD3a;T1A;belegt;Vorlage + ND
+U21;2;VDD2a;T2A;belegt;Vorlage + ND
+U21;3;VDD1a;T3A;belegt;Vorlage + ND
+U21;4;VSS;GND;belegt;Vorlage + ND
+U21;5;NRSTI;RST12;belegt;Vorlage + ND
+U21;6;CI;TX12;belegt;Vorlage + ND
+U21;7;RO;RX12;belegt;Vorlage + ND
+U21;8;CLKI;CLK25;belegt;Vorlage + ND
+U21;9;BI;BI;belegt;Vorlage + ND
+U21;10;ROSC;-;NC;Vorlage + ND
+U21;11;LITE;LITE;belegt;Vorlage + ND
+U21;12;INVCLK;-;NC;Vorlage + ND
+U21;13;PLL_VSS;GND;belegt;Vorlage + ND
+U21;14;V08a;V08;belegt;Vorlage + ND
+U21;15;V12a;V12;belegt;Vorlage + ND
+U21;16;V12b;V12;belegt;Vorlage + ND
+U21;17;V08b;V08;belegt;Vorlage + ND
+U21;18;VSS;GND;belegt;Vorlage + ND
+U21;19;MODE;-;NC;Vorlage + ND
+U21;20;TEMP_P;-;NC;Vorlage + ND
+U21;21;TEMP_N;-;NC;Vorlage + ND
+U21;22;BO;BO0;belegt;Vorlage + ND
+U21;23;CLKO;-;NC;Vorlage + ND
+U21;24;RI;RI0;belegt;Vorlage + ND
+U21;25;CO;CO0;belegt;Vorlage + ND
+U21;26;NRSTO;RST0;belegt;Vorlage + ND
+U21;27;VSS;GND;belegt;Vorlage + ND
+U21;28;VDD1b;T3B;belegt;Vorlage + ND
+U21;29;VDD2b;T2B;belegt;Vorlage + ND
+U21;30;VDD3b;T1B;belegt;Vorlage + ND
+U21;31;VDD;MID;belegt;Vorlage + ND
+U21;32;VSS;GND;belegt;Vorlage + ND
+U24;1;DIR1;GND;belegt;Vorlage + TI
+U24;2;DIR2;GND;belegt;Vorlage + TI
+U24;3;A1;RST12;belegt;Vorlage + TI
+U24;4;A2;TX12;belegt;Vorlage + TI
+U24;5;A3;RX12;belegt;Vorlage + TI
+U24;6;A4;GND;belegt;Vorlage + TI
+U24;7;DIR3;V12;belegt;Vorlage + TI
+U24;8;DIR4;V12;belegt;Vorlage + TI
+U24;9;nOE;SHIFT_OE;belegt;Vorlage + TI
+U24;10;GND;GND;belegt;Vorlage + TI
+U24;11;B4;-;NC;Vorlage + TI
+U24;12;B3;UART_RX;belegt;Vorlage + TI
+U24;13;B2;UART_TX;belegt;Vorlage + TI
+U24;14;B1;ASIC_RST;belegt;Vorlage + TI
+U24;15;VCCB;3V3;belegt;Vorlage + TI
+U24;16;VCCA;V12;belegt;Vorlage + TI
+U23;1;OE;V12;belegt;Vorlage + A1 + Datenblatt
+U23;2;GND;GND;belegt;Vorlage + A1 + Datenblatt
+U23;3;OUT;CLK25;belegt;Vorlage + A1 + Datenblatt
+U23;4;VDD;V12;belegt;Vorlage + A1 + Datenblatt
+C59;1;1;V12;belegt;OSM
+C59;2;2;GND;belegt;OSM
+C50;1;1;3V3;belegt;Vorlage + TI
+C50;2;2;GND;belegt;Vorlage + TI
+C47;1;1;V12;belegt;Vorlage + TI
+C47;2;2;GND;belegt;Vorlage + TI
+R96;1;1;SHIFT_OE;belegt;Vorlage + Gaia
+R96;2;2;GND;belegt;Vorlage + Gaia
+R410;1;1;BI;belegt;OSM
+R410;2;2;GND;belegt;OSM
+R412;1;1;LITE;belegt;OSM
+R412;2;2;GND;belegt;OSM
+C69;1;1;MID;belegt;Vorlage + ND
+C69;2;2;T1A;belegt;Vorlage + ND
+C70;1;1;T1A;belegt;Vorlage + ND
+C70;2;2;T2A;belegt;Vorlage + ND
+C75;1;1;T2A;belegt;Vorlage + ND
+C75;2;2;T3A;belegt;Vorlage + ND
+C76;1;1;T3A;belegt;Vorlage + ND
+C76;2;2;GND;belegt;Vorlage + ND
+C79;1;1;MID;belegt;Vorlage + ND
+C79;2;2;T1B;belegt;Vorlage + ND
+C80;1;1;T1B;belegt;Vorlage + ND
+C80;2;2;T2B;belegt;Vorlage + ND
+C81;1;1;T2B;belegt;Vorlage + ND
+C81;2;2;T3B;belegt;Vorlage + ND
+C82;1;1;T3B;belegt;Vorlage + ND
+C82;2;2;GND;belegt;Vorlage + ND
+C60;1;1;V12;belegt;Vorlage + ND
+C60;2;2;GND;belegt;Vorlage + ND
+C78;1;1;V08;belegt;Vorlage + ND
+C78;2;2;GND;belegt;Vorlage + ND
+C85;1;1;V12;belegt;Vorlage + ND
+C85;2;2;GND;belegt;Vorlage + ND
+C89;1;1;V08;belegt;Vorlage + ND
+C89;2;2;GND;belegt;Vorlage + ND
+C63;1;1;MID;belegt;Vorlage + S2
+C63;2;2;GND;belegt;Vorlage + S2
+J1;1;VIN;RAW12;belegt;Vorlage + Q7
+J1;2;GND;GND;belegt;Vorlage + Q7
+J1;3;FIX1;-;NC;Vorlage + Q7
+J1;4;FIX2;-;NC;Vorlage + Q7
+F1;1;1;RAW12;belegt;Vorlage + A1 + Datenblatt
+F1;2;2;VIN12;belegt;Vorlage + A1 + Datenblatt
+D1;1;1;VIN12;belegt;Vorlage + LF
+D1;2;2;GND;belegt;Vorlage + LF
+C66;1;1;VIN12;belegt;Vorlage + A1 + Datenblatt
+C66;2;2;GND;belegt;Vorlage + A1 + Datenblatt
+C67;1;1;VIN12;belegt;Vorlage + A1 + Datenblatt
+C67;2;2;GND;belegt;Vorlage + A1 + Datenblatt
+U5;1;BS;BST5;belegt;Vorlage + AP + Gaia
+U5;2;GND;GND;belegt;Vorlage + AP + Gaia
+U5;3;FB;FB5;belegt;Vorlage + AP + Gaia
+U5;4;EN;EN5;belegt;Vorlage + AP + Gaia
+U5;5;IN;AUXIN;belegt;Vorlage + AP + Gaia
+U5;6;SW;SW5;belegt;Vorlage + AP + Gaia
+C21;1;1;AUXIN;belegt;Vorlage + AP
+C21;2;2;GND;belegt;Vorlage + AP
+C309;1;1;BST5;belegt;Vorlage + AP
+C309;2;2;SW5;belegt;Vorlage + AP
+D2;1;1;SW5;belegt;Vorlage + AP
+D2;2;2;GND;belegt;Vorlage + AP
+L3;1;1;SW5;belegt;Vorlage + Gaia
+L3;2;2;AUX5;belegt;Vorlage + Gaia
+C39;1;1;AUX5;belegt;Vorlage + AP
+C39;2;2;GND;belegt;Vorlage + AP
+R17;1;1;AUX5;belegt;Vorlage + Gaia
+R17;2;2;FB5;belegt;Vorlage + Gaia
+R18;1;1;FB5;belegt;Vorlage + Gaia
+R18;2;2;GND;belegt;Vorlage + Gaia
+D3;1;1;MOD_5V;belegt;Vorlage + Gaia
+D3;2;2;AUX5;belegt;Vorlage + Gaia
+U20;1;VIN;AUX5;belegt;Vorlage + A1 + Datenblatt
+U20;2;GND;GND;belegt;Vorlage + A1 + Datenblatt
+U20;3;EN;EN_LDO;belegt;Vorlage + A1 + Datenblatt
+U20;4;NC;-;NC;Vorlage + A1 + Datenblatt
+U20;5;OUT;V08;belegt;Vorlage + A1 + Datenblatt
+C138;1;1;AUX5;belegt;Vorlage + ND
+C138;2;2;GND;belegt;Vorlage + ND
+C141;1;1;V08;belegt;Vorlage + ND
+C141;2;2;GND;belegt;Vorlage + ND
+U19;1;VIN;AUX5;belegt;Vorlage + A1 + Datenblatt
+U19;2;GND;GND;belegt;Vorlage + A1 + Datenblatt
+U19;3;EN;EN_LDO;belegt;Vorlage + A1 + Datenblatt
+U19;4;NC;-;NC;Vorlage + A1 + Datenblatt
+U19;5;OUT;V12;belegt;Vorlage + A1 + Datenblatt
+C140;1;1;AUX5;belegt;Vorlage + ND
+C140;2;2;GND;belegt;Vorlage + ND
+C139;1;1;V12;belegt;Vorlage + ND
+C139;2;2;GND;belegt;Vorlage + ND
+C330;1;1;VIN12;belegt;TI + OSM
+C330;2;2;GND;belegt;TI + OSM
+C331;1;1;VIN12;belegt;TI + OSM
+C331;2;2;GND;belegt;TI + OSM
+R344;1;1;GND;belegt;TI + OSM
+R344;2;2;MSEL_A;belegt;TI + OSM
+R345;1;1;MSEL_A;belegt;TI + OSM
+R345;2;2;BP1;belegt;TI + OSM
+R346;1;1;GND;belegt;TI + OSM
+R346;2;2;VSEL_A;belegt;TI + OSM
+R347;1;1;VSEL_A;belegt;TI + OSM
+R347;2;2;BP1;belegt;TI + OSM
+U26;1;IN;AUX5;belegt;A1
+U26;2;GND;GND;belegt;A1
+U26;3;EN;AUX5;belegt;A1
+U26;4;NC;-;NC;A1
+U26;5;OUT;3V3;belegt;A1
+U25;1;nOE;GND;belegt;A1
+U25;2;A;RGB_IO;belegt;A1
+U25;3;GND;GND;belegt;A1
+U25;4;Y;RGB_BUF;belegt;A1
+U25;5;VCC;AUX5;belegt;A1
+C601;1;1;AUX5;belegt;A1
+C601;2;2;GND;belegt;A1
+C602;1;1;3V3;belegt;A1
+C602;2;2;GND;belegt;A1
+C603;1;1;AUX5;belegt;A1
+C603;2;2;GND;belegt;A1
+R600;1;1;RGB_IO;belegt;A1
+R600;2;2;GND;belegt;A1
+R601;1;1;AUXIN;belegt;A1
+R601;2;2;EN5;belegt;A1
+R602;1;1;EN5;belegt;A1
+R602;2;2;GND;belegt;A1
+R603;1;1;RGB_BUF;belegt;A1
+R603;2;2;RGB_DIN;belegt;A1
+R604;1;1;FAN_CFG;belegt;A1
+R604;2;2;3V3;belegt;A1
+R605;1;1;EN_LDO;belegt;A1
+R605;2;2;GND;belegt;A1
+R606;1;1;VR_EN;belegt;A1
+R606;2;2;GND;belegt;A1
+R607;1;1;VR_EN;belegt;A1
+R607;2;2;EN_LDO;belegt;A1
+F2;1;1;RAW12;belegt;A1
+F2;2;2;AUXIN;belegt;A1
+R608;1;1;ALERT1;belegt;TI + A1
+R608;2;2;3V3;belegt;TI + A1
+U6;1;VDD3a;H1A;belegt;Vorlage + ND
+U6;2;VDD2a;H2A;belegt;Vorlage + ND
+U6;3;VDD1a;H3A;belegt;Vorlage + ND
+U6;4;VSS;MID;belegt;Vorlage + ND
+U6;5;BO;-;NC;Vorlage + ND
+U6;6;CLKO;-;NC;Vorlage + ND
+U6;7;RI;END_RI;belegt;Vorlage + ND
+U6;8;CO;-;NC;Vorlage + ND
+U6;9;NRSTO;-;NC;Vorlage + ND
+U6;10;ROSC;-;NC;Vorlage + ND
+U6;11;LITE;LITE1;belegt;Vorlage + ND
+U6;12;INVCLK;INV1;belegt;Vorlage + ND
+U6;13;PLL_VSS;MID;belegt;Vorlage + ND
+U6;14;V08a;H08;belegt;Vorlage + ND
+U6;15;V12a;H12;belegt;Vorlage + ND
+U6;16;V12b;H12;belegt;Vorlage + ND
+U6;17;V08b;H08;belegt;Vorlage + ND
+U6;18;VSS;MID;belegt;Vorlage + ND
+U6;19;MODE;MID;belegt;Vorlage + ND
+U6;20;TEMP_P;-;NC;Vorlage + ND
+U6;21;TEMP_N;-;NC;Vorlage + ND
+U6;22;NRSTI;RST1;belegt;Vorlage + ND
+U6;23;CI;CI1;belegt;Vorlage + ND
+U6;24;RO;RO1;belegt;Vorlage + ND
+U6;25;CLKI;CLK1;belegt;Vorlage + ND
+U6;26;BI;BI1;belegt;Vorlage + ND
+U6;27;VSS;MID;belegt;Vorlage + ND
+U6;28;VDD1b;H3B;belegt;Vorlage + ND
+U6;29;VDD2b;H2B;belegt;Vorlage + ND
+U6;30;VDD3b;H1B;belegt;Vorlage + ND
+U6;31;VDD;CORE;belegt;Vorlage + ND
+U6;32;VSS;MID;belegt;Vorlage + ND
+C94;1;1;CORE;belegt;ND + S2
+C94;2;2;H1A;belegt;ND + S2
+C95;1;1;H1A;belegt;ND + S2
+C95;2;2;H2A;belegt;ND + S2
+C98;1;1;H2A;belegt;ND + S2
+C98;2;2;H3A;belegt;ND + S2
+C99;1;1;H3A;belegt;ND + S2
+C99;2;2;MID;belegt;ND + S2
+C90;1;1;CORE;belegt;ND + S2
+C90;2;2;H1B;belegt;ND + S2
+C91;1;1;H1B;belegt;ND + S2
+C91;2;2;H2B;belegt;ND + S2
+C92;1;1;H2B;belegt;ND + S2
+C92;2;2;H3B;belegt;ND + S2
+C93;1;1;H3B;belegt;ND + S2
+C93;2;2;MID;belegt;ND + S2
+C119;1;1;H12;belegt;ND + S2
+C119;2;2;MID;belegt;ND + S2
+C120;1;1;H08;belegt;ND + S2
+C120;2;2;MID;belegt;ND + S2
+C121;1;1;H12;belegt;ND + S2
+C121;2;2;MID;belegt;ND + S2
+C126;1;1;H08;belegt;ND + S2
+C126;2;2;MID;belegt;ND + S2
+C61;1;1;CORE;belegt;ND + S2
+C61;2;2;MID;belegt;ND + S2
+U18;1;VIN;AUX5;belegt;Vorlage + ND
+U18;2;GND;MID;belegt;Vorlage + ND
+U18;3;EN;EN_H;belegt;Vorlage + ND
+U18;4;NC;-;NC;Vorlage + ND
+U18;5;OUT;H08;belegt;Vorlage + ND
+U16;1;VIN;AUX5;belegt;Vorlage + ND
+U16;2;GND;MID;belegt;Vorlage + ND
+U16;3;EN;EN_H;belegt;Vorlage + ND
+U16;4;NC;-;NC;Vorlage + ND
+U16;5;OUT;H12;belegt;Vorlage + ND
+C136;1;1;AUX5;belegt;Vorlage + ND
+C136;2;2;MID;belegt;Vorlage + ND
+C137;1;1;H08;belegt;Vorlage + ND
+C137;2;2;MID;belegt;Vorlage + ND
+C134;1;1;AUX5;belegt;Vorlage + ND
+C134;2;2;MID;belegt;Vorlage + ND
+C135;1;1;H12;belegt;Vorlage + ND
+C135;2;2;MID;belegt;Vorlage + ND
+D4;1;1;EN_H;belegt;S2
+D4;2;2;EN_LDO;belegt;S2
+R100;1;1;EN_H;belegt;ND + S2
+R100;2;2;MID;belegt;ND + S2
+R101;1;1;END_RI;belegt;ND + S2
+R101;2;2;H12;belegt;ND + S2
+R102;1;1;LITE1;belegt;ND + S2
+R102;2;2;MID;belegt;ND + S2
+R103;1;1;INV1;belegt;ND + S2
+R103;2;2;MID;belegt;ND + S2
+U27;1;OE;H12;belegt;ND + S2
+U27;2;GND;MID;belegt;ND + S2
+U27;3;OUT;CLK1;belegt;ND + S2
+U27;4;VDD;H12;belegt;ND + S2
+C127;1;1;H12;belegt;S2
+C127;2;2;MID;belegt;S2
+U22;1;OUTA;AOUT;belegt;Vorlage + SGM + ND
+U22;2;IN-A;AM;belegt;Vorlage + SGM + ND
+U22;3;IN+A;AP;belegt;Vorlage + SGM + ND
+U22;4;V+;AUX5;belegt;Vorlage + SGM + ND
+U22;5;IN+B;BP;belegt;Vorlage + SGM + ND
+U22;6;IN-B;BM;belegt;Vorlage + SGM + ND
+U22;7;OUTB;BOUT;belegt;Vorlage + SGM + ND
+U22;8;OUTC;COUT;belegt;Vorlage + SGM + ND
+U22;9;IN-C;CM;belegt;Vorlage + SGM + ND
+U22;10;IN+C;CP;belegt;Vorlage + SGM + ND
+U22;11;V-;GND;belegt;Vorlage + SGM + ND
+U22;12;IN+D;DP;belegt;Vorlage + SGM + ND
+U22;13;IN-D;DM;belegt;Vorlage + SGM + ND
+U22;14;OUTD;DOUT;belegt;Vorlage + SGM + ND
+R701;1;1;CO0;belegt;S2 + ND
+R701;2;2;AP;belegt;S2 + ND
+R702;1;1;MID;belegt;S2 + ND
+R702;2;2;AP;belegt;S2 + ND
+R703;1;1;GND;belegt;S2 + ND
+R703;2;2;AM;belegt;S2 + ND
+R704;1;1;AOUT;belegt;S2 + ND
+R704;2;2;AM;belegt;S2 + ND
+R717;1;1;AOUT;belegt;ND + S2
+R717;2;2;CI1;belegt;ND + S2
+R705;1;1;RST0;belegt;S2 + ND
+R705;2;2;BP;belegt;S2 + ND
+R706;1;1;MID;belegt;S2 + ND
+R706;2;2;BP;belegt;S2 + ND
+R707;1;1;GND;belegt;S2 + ND
+R707;2;2;BM;belegt;S2 + ND
+R708;1;1;BOUT;belegt;S2 + ND
+R708;2;2;BM;belegt;S2 + ND
+R718;1;1;BOUT;belegt;ND + S2
+R718;2;2;RST1;belegt;ND + S2
+R709;1;1;BO0;belegt;S2 + ND
+R709;2;2;CP;belegt;S2 + ND
+R710;1;1;MID;belegt;S2 + ND
+R710;2;2;CP;belegt;S2 + ND
+R711;1;1;GND;belegt;S2 + ND
+R711;2;2;CM;belegt;S2 + ND
+R712;1;1;COUT;belegt;S2 + ND
+R712;2;2;CM;belegt;S2 + ND
+R719;1;1;COUT;belegt;ND + S2
+R719;2;2;BI1;belegt;ND + S2
+R713;1;1;RO1;belegt;S2 + ND
+R713;2;2;DP;belegt;S2 + ND
+R714;1;1;GND;belegt;S2 + ND
+R714;2;2;DP;belegt;S2 + ND
+R715;1;1;MID;belegt;S2 + ND
+R715;2;2;DM;belegt;S2 + ND
+R716;1;1;DOUT;belegt;S2 + ND
+R716;2;2;DM;belegt;S2 + ND
+R720;1;1;DOUT;belegt;ND + S2
+R720;2;2;RI0;belegt;ND + S2
+R721;1;1;BO0;belegt;ND + S2
+R721;2;2;GND;belegt;ND + S2
+C142;1;1;AUX5;belegt;S2
+C142;2;2;GND;belegt;S2
+C143;1;1;AUX5;belegt;S2
+C143;2;2;GND;belegt;S2
+C144;1;1;MID;belegt;S2
+C144;2;2;GND;belegt;S2
+U3;1;GND;GND;belegt;Vorlage + GS
+U3;2;nRESET;POR_N;belegt;Vorlage + GS
+U3;3;VCC;3V3;belegt;Vorlage + GS
+C54;1;1;3V3;belegt;Vorlage + R1
+C54;2;2;GND;belegt;Vorlage + R1
+R22;1;1;LAN_RST;belegt;Vorlage + R1
+R22;2;2;POR_N;belegt;Vorlage + R1
+U17;1;NC;-;NC;Vorlage + R1
+U17;2;A1;GND;belegt;Vorlage + R1
+U17;3;A2;GND;belegt;Vorlage + R1
+U17;4;GND;GND;belegt;Vorlage + R1
+U17;5;SDA;SDA5;belegt;Vorlage + R1
+U17;6;SCL;SCL5;belegt;Vorlage + R1
+U17;7;WP;AUX5;belegt;Vorlage + R1
+U17;8;VCC;AUX5;belegt;Vorlage + R1
+C65;1;1;AUX5;belegt;Vorlage + R1
+C65;2;2;GND;belegt;Vorlage + R1
+Q1;1;G;GATE3;belegt;Vorlage + UMW + AN10441
+Q1;2;S;SCL;belegt;Vorlage + UMW + AN10441
+Q1;3;D;SCL5;belegt;Vorlage + UMW + AN10441
+Q2;1;G;GATE3;belegt;Vorlage + UMW + AN10441
+Q2;2;S;SDA;belegt;Vorlage + UMW + AN10441
+Q2;3;D;SDA5;belegt;Vorlage + UMW + AN10441
+R67;1;1;3V3;belegt;Vorlage + R1
+R67;2;2;GATE3;belegt;Vorlage + R1
+R69;1;1;SCL5;belegt;Vorlage + R1
+R69;2;2;AUX5;belegt;Vorlage + R1
+R70;1;1;SDA5;belegt;Vorlage + R1
+R70;2;2;AUX5;belegt;Vorlage + R1

@@ -1,0 +1,6 @@
+219 Positionen in Stückdaten, KiCad-Positionen und Schaltplan konsistent.
+741 logische Pins, 132 benannte Netze und 50 einzeln isolierte Pins.
+U3, U17, Q1, Q2 und U24 mit Einbauseite, Drehung und Netzen der R1-Schaltung abgeglichen.
+Beide Spannungsbereiche, ASIC-Kette, Versorgungsfreigabe, Rückführung, Steckleisten und Takte entsprechen der R1-Spezifikation.
+IPC-D-356 mit 888 Kontaktflächen über alle 741 logischen Kontakte geprüft. IPC-2581 enthält 219 zugeordnete Bauteile.
+6 Lagen, Dateizahl und Endmarken von 13 Gerber- und 2 Bohrdateien geprüft.

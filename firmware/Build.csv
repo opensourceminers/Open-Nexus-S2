@@ -1,0 +1,4 @@
+﻿Projekt;Ziel;ESP-IDF;Ergebnis;Im Build erzeugte Datei;Bytes;SHA-256
+open_nexus_s2_diag;esp32s3;5.3.6;gebaut;bootloader/bootloader.bin;20560;81ce053663141433a17ef6165b1fd1f58a20d6ee7b8c5963e72a192ccf849009
+open_nexus_s2_diag;esp32s3;5.3.6;gebaut;partition_table/partition-table.bin;3072;7f00b6c042a89b15b0cac534f82ed988caf29278ff5700b0c511eb1b5bb7c820
+open_nexus_s2_diag;esp32s3;5.3.6;gebaut;open_nexus_s2_diag.bin;216368;369bc1281fa8862583d88c06e17d767e74e41b6b85d9b0ace61d92c1de37d202

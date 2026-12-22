@@ -1,0 +1,15 @@
+﻿Menge;Zuordnung;Teil;Ausführung;Hinweis
+1;Leiterplatte;Open Nexus S2 R1;90 × 165 × 1,6 mm mit sechs Kupferlagen;Daten und Lagenaufbau unter DFM
+1;J10 und J11;LILYGO T-Display-S3 ohne Touch;USB rechts;Kontakt 1 am Träger trifft Modulpin 12
+2;Modulseite;Einreihige Stiftleiste mit 12 Kontakten;Raster 2,54 mm;Nur falls am Modul nicht bereits montiert
+1;F1;MINI-Flachsicherung;Höchstens 20 A nach Rating des Halters 3568;Auf Netzteil und Leitungsquerschnitt abstimmen
+1;J1;Passender XT30-Kabelsatz;+12 V am unteren Stift;Mit Zugentlastung
+1;Extern;Geregelte 12-V-DC-Versorgung;Mit Kurzschlussschutz;Leistung nach Betriebspunkt einschließlich Wandler und Lüfter
+1;U21 und U6;Gemeinsamer Kühler mit zwei Kontaktflächen;Kühlraum als STEP;Isoliert montieren
+1 Satz;U21 und U6;Gegenplatte mit isolierter Halterung;75 oder 78 mm Lochbild;C61 und C63 freihalten
+1 Satz;U21 und U6;Wärmeleitmaterial und Isolierung;Zwei Kontaktflächen;Dünn und vollflächig
+1;U101 und U102;Kühlprofil über beiden Reglern;Hüllkörper als STEP;Abstand zu C68 und C301 einhalten
+1 Satz;U101 und U102;Wärmeleitpads und Halterung;Zwei Kontaktflächen 6,4 × 4,4 mm;Kein Druck auf benachbarte Bauteile
+1 bis 3;M1 M2 M3;Vierpolige 12-V-PWM-Lüfter;Nach Gehäuse und Kühler;M1 und M3 teilen PWM1, nur M1 und M2 haben Tacho
+1 Satz;Montage;Rahmen, Schrauben und Abstandshalter;Sechs Löcher Ø 3,2 mm;Leiterplatte nicht verspannen
+0;J12;5-V-ARGB-Zubehör;Optional;Signal über GPIO16

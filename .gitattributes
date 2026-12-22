@@ -1,0 +1,5 @@
+# Keep exported KiCad, CAM and measurement files byte-identical to SHA256SUMS.txt.
+* -text
+*.pdf binary
+*.png binary
+*.step -diff

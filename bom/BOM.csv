@@ -1,0 +1,220 @@
+﻿Ref;Menge;Wert;MPN;Geometrie R1;Blatt;Seite;X mm;Y mm;Winkel;Grundlage;Hinweis
+J10;1;T-Display-S3 P2;SSW-112-01-G-S;Sock12;Schnittstellen;F;37.65;1.5;0;TDS + FW;USB rechts. Trägerkontakt 1 links trifft Modulpin 12. 3V3 bleibt isoliert.
+J11;1;T-Display-S3 P1;SSW-112-01-G-S;Sock12;Schnittstellen;F;37.65;24.36;0;TDS + FW;USB rechts. Trägerkontakt 1 links trifft Modulpin 12. 3V3 bleibt isoliert.
+J12;1;ARGB;TSW-104-07-G-S;ARGB;Schnittstellen;F;87.9;61.8;180;Vorlage + A1 + Datenblatt;Position 3 vom 5-V-Ende vor Montage entfernen. Nur 3 Stifte.
+M1;1;Lüfter M1;47053-1000;Fan4;Schnittstellen;F;87.35;29.9;180;Vorlage + A1 + Datenblatt;Kanal 1.
+M2;1;Lüfter M2;47053-1000;Fan4;Schnittstellen;F;74;29.9;180;Vorlage + A1 + Datenblatt;Kanal 2 mit Drehzahlrückmeldung.
+M3;1;Lüfter M3;47053-1000;Fan4;Schnittstellen;F;85.9;37.55;-90;Vorlage + A1 + Datenblatt;Optional. Mit M1 parallel gesteuert. Tacho frei.
+U36;1;EMC2302;EMC2302-1-AIZL-TR;MSOP10;Schnittstellen;F;58.6;28.7;0;Vorlage + FW + MC + Familie;EMC2302, CLK per Pull-up. Tacho M2 an FAN2.
+U37;1;TMP1075N;TMP1075NDRLR;SOT563;Schnittstellen;B;37.9;94;180;Vorlage + A1 + Datenblatt;ASIC 0x48. ALERT unbeschaltet.
+C88;1;100n;CL05B104KO5NNNC;0402;Schnittstellen;B;35.7;94;90;Vorlage + OSM;
+U38;1;TMP1075N;TMP1075NDRLR;SOT563;Schnittstellen;B;36.9;47.25;180;Vorlage + A1 + Datenblatt;Wandler 0x49. ALERT unbeschaltet.
+C87;1;100n;CL05B104KO5NNNC;0402;Schnittstellen;B;34.65;47.25;90;Vorlage + OSM;
+C103;1;100n;CL05B104KO5NNNC;0402;Schnittstellen;F;54.8;29.5;-90;Vorlage + OSM;
+R201;1;4k7;RC0402FR-074K7L;0402;Schnittstellen;F;54.4;26.61;-90;OSM;I²C-Pull-up nach 3V3.
+R202;1;4k7;RC0402FR-074K7L;0402;Schnittstellen;F;53.1;26.61;-90;OSM;I²C-Pull-up nach 3V3.
+R33;1;10k;RC0402FR-0710KL;0402;Schnittstellen;F;63.05;30.75;180;OSM;
+R35;1;10k;RC0402FR-0710KL;0402;Schnittstellen;F;63.05;27.45;0;OSM;
+U2;1;W5500;W5500;LQFP48;Ethernet;F;38.7;12.7;0;Vorlage + A1 + Datenblatt;W5500 über SPI. U3 hält Pin 37 über R22 beim Start auf Low.
+J2;1;HR913550A;HR913550A;HR913550A;Ethernet;F;11.52;15.3;90;Vorlage + A1 + Datenblatt;RX-Mittelanzapfung frei.
+X1;1;25 MHz;ABM8AIG-25.000MHZ-12-2Z-T3;XTAL3225;Ethernet;F;50;12.8;0;Vorlage + WIZ;CL 12 pF. C62 und C64 je 18 pF setzen etwa 3 pF Streukapazität voraus.
+R12;1;49R9;RC0402FR-0749R9L;0402;Ethernet;F;26.2;11.06;-90;Vorlage + WIZ + HR;Abschlusswiderstände 1 %.
+R11;1;49R9;RC0402FR-0749R9L;0402;Ethernet;F;27.6;9.34;90;Vorlage + WIZ + HR;Abschlusswiderstände 1 %.
+R20;1;10R;RC0402FR-0710RL;0402;Ethernet;F;23.8;16;0;Vorlage + WIZ + HR;Abschlusswiderstände 1 %.
+C57;1;22n;CL05B223KO5NNNC;0402;Ethernet;F;23.8;17.4;0;Vorlage + WIZ + HR;Abschlusswiderstände 1 %.
+C55;1;6n8;GRM155R71H682KA01D;0402;Ethernet;F;25.0;13.33;180;Vorlage + WIZ + HR;Abschlusswiderstände 1 %.
+C53;1;6n8;GRM155R71H682KA01D;0402;Ethernet;F;25.0;12.1;180;Vorlage + WIZ + HR;Abschlusswiderstände 1 %.
+R28;1;49R9;RC0402FR-0749R9L;0402;Ethernet;F;28.3;13.81;-90;Vorlage + WIZ + HR;Abschlusswiderstände 1 %.
+R27;1;49R9;RC0402FR-0749R9L;0402;Ethernet;F;28.3;11.62;90;Vorlage + WIZ + HR;Abschlusswiderstände 1 %.
+C56;1;10n;CL05B103KB5NNNC;0402;Ethernet;F;29.6;15.2;0;Vorlage + WIZ + HR;Abschlusswiderstände 1 %.
+R23;1;12k4;RC0402FR-0712K4L;0402;Ethernet;F;31.4;14.45;180;Vorlage + WIZ + HR;Abschlusswiderstände 1 %.
+R4;1;330R;RC0402FR-07330RL;0402;Ethernet;F;24;5.1;0;Vorlage + WIZ + HR;Abschlusswiderstände 1 %.
+R7;1;330R;RC0402FR-07330RL;0402;Ethernet;F;25;20;0;Vorlage + WIZ + HR;Abschlusswiderstände 1 %.
+C205;1;1n/2kV;GR431BR7LA102KW66L;1206;Ethernet;F;24.2;23;0;WIZ + HR;1 nF zwischen Gehäuseschirm und Masse. Keine zugesicherte Sicherheitsisolierung.
+FB1;1;600R @100MHz;BLM18PG601SN1D;0603;Ethernet;F;32.7;20.5;90;Vorlage + WIZ;Analogversorgung.
+C38;1;100n;CL05B104KO5NNNC;0402;Ethernet;F;34.8;19.65;90;Vorlage + WIZ;Lokale Abblockung.
+C46;1;100n;CL05B104KO5NNNC;0402;Ethernet;F;36.35;19.35;-90;Vorlage + WIZ;Lokale Abblockung.
+C48;1;100n;CL05B104KO5NNNC;0402;Ethernet;F;37.65;19.35;-90;Vorlage + WIZ;Lokale Abblockung.
+C58;1;100n;CL05B104KO5NNNC;0402;Ethernet;F;42.1;19.3;-90;Vorlage + WIZ;Lokale Abblockung.
+C49;1;100n;CL05B104KO5NNNC;0402;Ethernet;F;43.4;19.3;-90;Vorlage + WIZ;Lokale Abblockung.
+C52;1;100n;CL05B104KO5NNNC;0402;Ethernet;F;44.7;19.3;-90;Vorlage + WIZ;Lokale Abblockung.
+C41;1;10u;CL10A106KP8NNNC;0603;Ethernet;F;46.1;19.3;-90;WIZ;Lokale Abblockung.
+C43;1;10n;CL05B103KB5NNNC;0402;Ethernet;F;40.75;19.1;-90;Vorlage + WIZ;W5500-Referenzschaltung.
+C44;1;4u7;CL10A475KP8NNNC;0603;Ethernet;F;39.35;19.5;-90;Vorlage + WIZ;W5500-Referenzschaltung.
+C51;1;10u;CL10A106KP8NNNC;0603;Ethernet;F;46;17;0;Vorlage + WIZ;W5500-Referenzschaltung.
+C40;1;100n;CL05B104KO5NNNC;0402;Ethernet;F;49;17;0;Vorlage + WIZ;W5500-Referenzschaltung.
+R14;1;1M;RC0402FR-071ML;0402;Ethernet;F;46.1;13.2;90;WIZ;W5500-Referenzschaltung.
+C62;1;18p;GRM1555C1H180JA01D;0402;Ethernet;F;47.1;14.25;-90;Vorlage + WIZ;W5500-Referenzschaltung.
+C64;1;18p;GRM1555C1H180JA01D;0402;Ethernet;F;52.8;12.405;-90;Vorlage + WIZ;W5500-Referenzschaltung.
+R211;1;10k;RC0402FR-0710KL;0402;Ethernet;F;34.55;5.1;90;OSM;Strap für Auto-Negotiation.
+R212;1;10k;RC0402FR-0710KL;0402;Ethernet;F;35.8;5.1;90;OSM;Strap für Auto-Negotiation.
+R213;1;10k;RC0402FR-0710KL;0402;Ethernet;F;37.33;5.1;90;OSM;Strap für Auto-Negotiation.
+U101;1;TPS546D24A;TPS546D24ARVFR;LQFN40;Kernversorgung;F;49.6;47.3;90;FW + TI + A1;Primärstufe. PGD ungenutzt an GND. ALERT mit Pull-up.
+L1;1;150nH;SLC1175-151MEC;L_SLC;Kernversorgung;F;56.5;56.75;0;Coilcraft + A1;Für 2,35 V gesamt.
+C310;1;100n;CL05B104KO5NNNC;0402;Kernversorgung;F;50.89;50.85;0;Q7;Auslegung nach NerdQAxe++ Rev. 7.
+C311;1;4u7/6V3;CL05A475MQ5NRNC;0402;Kernversorgung;B;48.7;51.9;0;Q7;BP1V5 gegen DRTN.
+C312;1;4u7/25V;GRM188R61E475KE11D;0603;Kernversorgung;F;42.6;44.8;0;Q7;AVIN. Mindestens 1 µF effektiv nach DC-Bias, Alterung, Toleranz und Temperatureinfluss erforderlich.
+C313;1;22u/10V;CL10A226MP8ZUNC;0603;Kernversorgung;F;42.6;46.1;0;Q7;VDD5. Effektiv mindestens 4,7 µF nach DC-Bias, Alterung, Toleranz und Temperatureinfluss erforderlich.
+R314;1;10R;RC0402FR-0710RL;0402;Kernversorgung;F;42.6;47.3;0;Q7;Auslegung nach NerdQAxe++ Rev. 7.
+C315;1;22p;GRM1555C1H220JA01D;0402;Kernversorgung;F;42.6;48.5;0;TI + OSM;Gemeinsam 44 pF nominal an VSHARE.
+C317;1;1n;GRM21BR71H102KA01L;0805;Kernversorgung;F;55.4;46.3;0;Q7;Auslegung nach NerdQAxe++ Rev. 7.
+R318;1;1R;RC0805FR-071RL;0805;Kernversorgung;F;55.4;44.3;180;Q7;Auslegung nach NerdQAxe++ Rev. 7.
+C22;1;10u/25V;CL21A106KAYNNNE;0805;Kernversorgung;F;47.1;41.55;90;Vorlage + Q7;Eingangskeramik.
+C23;1;10u/25V;CL21A106KAYNNNE;0805;Kernversorgung;F;49.6;41.55;90;Vorlage + Q7;Eingangskeramik.
+C24;1;10u/25V;CL21A106KAYNNNE;0805;Kernversorgung;F;52.1;41.55;90;Vorlage + Q7;Eingangskeramik.
+C10;1;100u/6V3;CL31A107MQHNNNE;1206;Kernversorgung;F;57.4;63.85;0;Vorlage + Q7;Keramik.
+C11;1;100u/6V3;CL31A107MQHNNNE;1206;Kernversorgung;F;57.4;66.7;0;Vorlage + Q7;Keramik.
+C9;1;100u/6V3;CL31A107MQHNNNE;1206;Kernversorgung;F;57.4;69.55;0;Vorlage + Q7;Keramik.
+C14;1;100u/6V3;CL31A107MQHNNNE;1206;Kernversorgung;F;67.65;63.85;0;Vorlage + Q7;Keramik.
+C13;1;100u/6V3;CL31A107MQHNNNE;1206;Kernversorgung;F;67.65;66.7;0;Vorlage + Q7;Keramik.
+C12;1;100u/6V3;CL31A107MQHNNNE;1206;Kernversorgung;F;67.65;69.55;0;Vorlage + Q7;Keramik.
+C68;1;470u/6V3;6SVP470M;Can8;Kernversorgung;F;69.85;54.4;180;Vorlage + A1 + Datenblatt;
+U102;1;TPS546D24A;TPS546D24ARVFR;LQFN40;Kernversorgung;F;17.2;47.3;90;FW + TI + A1;Folgestufe nach TI Tabelle 7-5. PMB_DATA inaktiv fest an PGND. VSEL, ADRSEL und MSEL1 an PGND. MSEL2 an PGND für die zweite Phase.
+L2;1;150nH;SLC1175-151MEC;L_SLC;Kernversorgung;F;22;56.75;0;Coilcraft + A1;Für 2,35 V gesamt.
+C320;1;100n;CL05B104KO5NNNC;0402;Kernversorgung;F;18.14;50.85;0;Q7;Auslegung nach NerdQAxe++ Rev. 7.
+C321;1;4u7/6V3;CL05A475MQ5NRNC;0402;Kernversorgung;B;16.3;51.9;0;Q7;BP1V5 gegen DRTN.
+C322;1;4u7/25V;GRM188R61E475KE11D;0603;Kernversorgung;F;10.2;44.8;0;Q7;AVIN. Mindestens 1 µF effektiv nach DC-Bias, Alterung, Toleranz und Temperatureinfluss erforderlich.
+C323;1;22u/10V;CL10A226MP8ZUNC;0603;Kernversorgung;F;10.2;46.1;0;Q7;VDD5. Effektiv mindestens 4,7 µF nach DC-Bias, Alterung, Toleranz und Temperatureinfluss erforderlich.
+R324;1;10R;RC0402FR-0710RL;0402;Kernversorgung;F;10.2;47.3;0;Q7;Auslegung nach NerdQAxe++ Rev. 7.
+C325;1;22p;GRM1555C1H220JA01D;0402;Kernversorgung;F;10.2;48.5;0;TI + OSM;Gemeinsam 44 pF nominal an VSHARE.
+C327;1;1n;GRM21BR71H102KA01L;0805;Kernversorgung;F;23.0;46.3;0;Q7;Auslegung nach NerdQAxe++ Rev. 7.
+R328;1;1R;RC0805FR-071RL;0805;Kernversorgung;F;23.0;44.3;180;Q7;Auslegung nach NerdQAxe++ Rev. 7.
+C1;1;10u/25V;CL21A106KAYNNNE;0805;Kernversorgung;F;14.7;41.55;90;Vorlage + Q7;Eingangskeramik.
+C2;1;10u/25V;CL21A106KAYNNNE;0805;Kernversorgung;F;17.2;41.55;90;Vorlage + Q7;Eingangskeramik.
+C3;1;10u/25V;CL21A106KAYNNNE;0805;Kernversorgung;F;19.7;41.55;90;Vorlage + Q7;Eingangskeramik.
+C35;1;100u/6V3;CL31A107MQHNNNE;1206;Kernversorgung;F;24.9;63.85;0;Vorlage + Q7;Keramik.
+C34;1;100u/6V3;CL31A107MQHNNNE;1206;Kernversorgung;F;24.9;66.7;0;Vorlage + Q7;Keramik.
+C32;1;100u/6V3;CL31A107MQHNNNE;1206;Kernversorgung;F;24.9;69.55;0;Vorlage + Q7;Keramik.
+C30;1;100u/6V3;CL31A107MQHNNNE;1206;Kernversorgung;F;35.15;63.85;0;Vorlage + Q7;Keramik.
+C31;1;100u/6V3;CL31A107MQHNNNE;1206;Kernversorgung;F;35.15;66.7;0;Vorlage + Q7;Keramik.
+C33;1;100u/6V3;CL31A107MQHNNNE;1206;Kernversorgung;F;35.15;69.55;0;Vorlage + Q7;Keramik.
+C301;1;470u/6V3;6SVP470M;Can8;Kernversorgung;F;35;54.4;180;Vorlage;
+R340;1;49R9;RC0402FR-0749R9L;0402;Kernversorgung;B;46.18;133.69;180;Q7;Positiver Messanschluss direkt am CORE-Feld von U6.
+R341;1;49R9;RC0402FR-0749R9L;0402;Kernversorgung;B;44.3;95.8;90;Q7;Differenzielle Fernmessung. Separater Abgriff nahe ASIC.
+C342;1;100p;GRM1555C1H101JA01D;0402;Kernversorgung;F;43.8;39.6;0;Q7;Eingangsfilter der Fernmessung.
+R343;1;0R;RC0402JR-070RL;0402;Kernversorgung;F;11.75;42;0;TI + A1;GOSNS direkt über Brücke an BP1V5 der Folgestufe nach Tabelle 7-5.
+U21;1;BM1373CC;BM1373CC;BM1373CC;ASIC;F;45;103.5;180;Vorlage + ND;Position 0, MODE unbeschaltet. Versorgung MID gegen GND. Kettenanschlüsse nach ND, getrennte Taktquellen.
+U24;1;SN74AVC4T774;SN74AVC4T774PWR;TSSOP16;ASIC;F;70.05;17.4;180;Vorlage + TI;WT774 im TSSOP-16. A mit 1,2 V, B mit 3,3 V.
+U23;1;XO 25 MHz;SX3M25.000E20F30THN;XO3225;ASIC;F;80.9;101.8;180;Vorlage + A1 + Datenblatt;SCTF 25 MHz bei 1,2 V.
+C59;1;100n;CL05B104KO5NNNC;0402;ASIC;F;80.9;99.4;180;OSM;
+C50;1;100n;CL05B104KO5NNNC;0402;ASIC;F;64.05;19;180;Vorlage + TI;Bypass an U24.15.
+C47;1;100n;CL05B104KO5NNNC;0402;ASIC;F;64.05;20.15;180;Vorlage + TI;Bypass an U24.16.
+R96;1;10k;RC0402FR-0710KL;0402;ASIC;F;64.0;15.1;180;Vorlage + Gaia;Neben U24.9. OE-Pulldown.
+R410;1;10k;RC0402FR-0710KL;0402;ASIC;F;53.35;102.87;0;OSM;Strap.
+R412;1;1k;RC0402FR-071KL;0402;ASIC;F;53.35;100.6;0;OSM;Strap.
+C69;1;1u;CL05A105KA5NQNC;0402;ASIC;B;53.05;110.32;90;Vorlage + ND;Lokale Abblockung U21 nach ND.
+C70;1;1u;CL05A105KA5NQNC;0402;ASIC;B;53.05;108.52;90;Vorlage + ND;Lokale Abblockung U21 nach ND.
+C75;1;1u;CL05A105KA5NQNC;0402;ASIC;B;53.05;106.72;90;Vorlage + ND;Lokale Abblockung U21 nach ND.
+C76;1;1u;CL05A105KA5NQNC;0402;ASIC;B;53.05;104.92;90;Vorlage + ND;Lokale Abblockung U21 nach ND.
+C79;1;1u;CL05A105KA5NQNC;0402;ASIC;B;36.95;110.32;90;Vorlage + ND;Lokale Abblockung U21 nach ND.
+C80;1;1u;CL05A105KA5NQNC;0402;ASIC;B;36.95;108.52;90;Vorlage + ND;Lokale Abblockung U21 nach ND.
+C81;1;1u;CL05A105KA5NQNC;0402;ASIC;B;36.95;106.72;90;Vorlage + ND;Lokale Abblockung U21 nach ND.
+C82;1;1u;CL05A105KA5NQNC;0402;ASIC;B;36.95;104.92;90;Vorlage + ND;Lokale Abblockung U21 nach ND.
+C60;1;1u;CL05A105KA5NQNC;0402;ASIC;B;36.95;97.04;180;Vorlage + ND;Lokale Abblockung U21 nach ND.
+C78;1;1u;CL05A105KA5NQNC;0402;ASIC;B;36.95;98.18;180;Vorlage + ND;Lokale Abblockung U21 nach ND.
+C85;1;1u;CL05A105KA5NQNC;0402;ASIC;B;53.05;97.04;0;Vorlage + ND;Lokale Abblockung U21 nach ND.
+C89;1;1u;CL05A105KA5NQNC;0402;ASIC;B;53.05;98.18;0;Vorlage + ND;Lokale Abblockung U21 nach ND.
+C63;1;330u/2V5;T520D337M2R5ATE007;CaseD;ASIC;B;45;113;0;Vorlage + S2;Lokaler Puffer für U21. Im CAD gegenüber dem Zentrum versetzt, um die Vias freizuhalten.
+J1;1;XT30PW-M;XT30PW-M;XT30;Hilfsspannungen;F;13.65;31.8;90;Vorlage + Q7;Eingang mit +12V am unteren Stift.
+F1;1;MINI 3568;3568;Keystone3568;Hilfsspannungen;F;24.65;29.7;0;Vorlage + A1 + Datenblatt;20-A-Halter gemäß Zeichnung. Sicherungseinsatz separat, höchstens 20 A.
+D1;1;SMBJ12A;SMBJ12A;SMB;Hilfsspannungen;F;35.45;30.6;90;Vorlage + LF;LE und Streifen unten. TVS-Diode. 1 = K, 2 = A.
+C66;1;220u/25V;EEEFP1E221AP;Can8;Hilfsspannungen;F;41.7;31.9;-90;Vorlage + A1 + Datenblatt;
+C67;1;220u/25V;EEEFP1E221AP;Can8;Hilfsspannungen;F;50.25;31.9;-90;Vorlage + A1 + Datenblatt;
+U5;1;AP3211;AP3211KTR-G1;SOT236;Hilfsspannungen;F;83.35;18.45;0;Vorlage + AP + Gaia;Hilfswandler.
+C21;1;10u/25V;CL21A106KAYNNNE;0805;Hilfsspannungen;F;83;21.6;180;Vorlage + AP;Eingang am IN-Pin.
+C309;1;10n;CL05B103KB5NNNC;0402;Hilfsspannungen;F;79.1;17.4;180;Vorlage + AP;Bootstrap-Kondensator neben Pin 1.
+D2;1;Schottky 40V;B340A-13-F;SMA;Hilfsspannungen;F;79.7;13.4;90;Vorlage + AP;SMA-Gehäuse.
+L3;1;4u7H;APH303012C4R7MP03;L3x3;Hilfsspannungen;F;83.4;13.95;90;Vorlage + Gaia;4,7 µH für AP3211.
+C39;1;22u/10V;CL21A226MPQNNNE;0805;Hilfsspannungen;F;83.55;10.35;0;Vorlage + AP;Ausgang C39.
+R17;1;84k5;RC0402FR-0784K5L;0402;Hilfsspannungen;F;79.1;18.4;0;Vorlage + Gaia;Oberer Teilerwiderstand.
+R18;1;16k2;RC0402FR-0716K2L;0402;Hilfsspannungen;F;79.1;19.4;180;Vorlage + Gaia;Unterer Teilerwiderstand.
+D3;1;Schottky 40V;B5819W-7-F;SOD123;Hilfsspannungen;F;66.65;4.9;0;Vorlage + Gaia;Modulversorgung.
+U20;1;TLV77308;TLV77308PDBVR;SOT235;Hilfsspannungen;F;7.4;95.7;0;Vorlage + A1 + Datenblatt;LDO.
+C138;1;1u;CL10A105KB8NNNC;0603;Hilfsspannungen;F;4.35;95.7;270;Vorlage + ND;Abblockung der beiden LDOs.
+C141;1;1u;CL10A105KB8NNNC;0603;Hilfsspannungen;F;10.45;95.7;270;Vorlage + ND;Abblockung der beiden LDOs.
+U19;1;TLV77312;TLV77312PDBVR;SOT235;Hilfsspannungen;F;7.4;99.7;0;Vorlage + A1 + Datenblatt;LDO.
+C140;1;1u;CL10A105KB8NNNC;0603;Hilfsspannungen;F;4.35;99.7;270;Vorlage + ND;Abblockung der beiden LDOs.
+C139;1;1u;CL10A105KB8NNNC;0603;Hilfsspannungen;F;10.45;99.7;270;Vorlage + ND;Abblockung der beiden LDOs.
+C330;1;4n7/50V;GRM155R71H472KA01D;0402;Kernversorgung;F;51.35;43.72;0;TI + OSM;PVIN-HF-Abblockung, X7R.
+C331;1;4n7/50V;GRM155R71H472KA01D;0402;Kernversorgung;F;18.95;43.72;0;TI + OSM;PVIN-HF-Abblockung, X7R.
+R344;1;4k64;RC0402FR-074K64L;0402;Kernversorgung;B;46.85;40.85;-90;TI + OSM;1 % für S2. Einstellung siehe docs/Schaltung.md.
+R345;1;3k16;RC0402FR-073K16L;0402;Kernversorgung;B;48.09;40.85;90;TI + OSM;1 % für S2. Einstellung siehe docs/Schaltung.md.
+R346;1;4k64;RC0402FR-074K64L;0402;Kernversorgung;B;49.65;40.85;-90;TI + OSM;1 % für S2. Einstellung siehe docs/Schaltung.md.
+R347;1;7k15;RC0402FR-077K15L;0402;Kernversorgung;B;50.89;40.85;90;TI + OSM;1 % für S2. Einstellung siehe docs/Schaltung.md.
+U26;1;AP2112K-3.3;AP2112K-3.3TRG1;SOT235;Zusatzlogik;F;51.86;5.03;0;A1;Nur Logik auf dem Träger.
+U25;1;74AHCT1G125;SN74AHCT1G125DBVR;SOT235;Zusatzlogik;F;71.1;7.7;0;A1;Pegelwandler für optionales ARGB. IO16 erfordert Softwareunterstützung.
+C601;1;4u7/10V;CL10A475KP8NNNC;0603;Zusatzlogik;F;48.86;5.03;-90;A1;Bypass U26.
+C602;1;4u7/10V;CL10A475KP8NNNC;0603;Zusatzlogik;F;54.86;5.03;-90;A1;Bypass U26.
+C603;1;100n;CL05B104KO5NNNC;0402;Zusatzlogik;F;74.1;6.7;-90;A1;Bypass U25.
+R600;1;100k;RC0402FR-07100KL;0402;Zusatzlogik;F;68.1;8.2;-90;A1;Ruhepegel ARGB.
+R601;1;47k;RC0402FR-0747KL;0402;Zusatzlogik;F;87;19.65;90;A1;Enable-Teiler U5.
+R602;1;15k;RC0402FR-0715KL;0402;Zusatzlogik;F;87;17.55;90;A1;Enable-Teiler U5.
+R603;1;330R;RC0402FR-07330RL;0402;Zusatzlogik;F;74.2;9;0;A1;Dämpfung.
+R604;1;22k;RC0402FR-0722KL;0402;Zusatzlogik;B;61;26.45;0;A1;CLK des EMC2302 über 22 kΩ an VDD. Legt keinen Startwert der Lüfter fest, diese Codierung gibt es nur bei EMC2303 und EMC2305.
+R605;1;47k;RC0402FR-0747KL;0402;Zusatzlogik;F;7;91.9;0;A1;Startpegel bis GPIO21 aktiv.
+R606;1;4k7;RC0402FR-074K7L;0402;Zusatzlogik;F;39;40.5;0;A1;Pulldown für Reglerfreigabe. Kein Schutz gegen PMBus-Übersteuerung.
+R607;1;0R;RC0603JR-070RL;0603;Zusatzlogik;F;39;39.2;0;A1;Brücke GPIO21 zu VR_EN. PMBus kann das Freigabesignal übergehen.
+F2;1;2A;0466002.NR;1206;Zusatzlogik;F;18;36.3;0;A1;Separate Absicherung für Hilfsversorgung.
+R608;1;10k;RC0402FR-0710KL;0402;Zusatzlogik;F;46;53.35;180;TI + A1;Pull-up für ungenutzten PMBus-Alarm, Primärstufe.
+U6;1;BM1373CC;BM1373CC;BM1373CC;ASIC_1;F;45;127.0;180;Vorlage + ND;Position 1, MODE an MID. Umgekehrte Schnittstellenfunktion nach ND. Versorgung CORE gegen MID.
+C94;1;1u;CL05A105KA5NQNC;0402;ASIC_1;B;53.05;133.82;90;ND + S2;Lokale Abblockung U6 nach ND.
+C95;1;1u;CL05A105KA5NQNC;0402;ASIC_1;B;53.05;132.02;90;ND + S2;Lokale Abblockung U6 nach ND.
+C98;1;1u;CL05A105KA5NQNC;0402;ASIC_1;B;53.05;130.22;90;ND + S2;Lokale Abblockung U6 nach ND.
+C99;1;1u;CL05A105KA5NQNC;0402;ASIC_1;B;53.05;128.42;90;ND + S2;Lokale Abblockung U6 nach ND.
+C90;1;1u;CL05A105KA5NQNC;0402;ASIC_1;B;36.95;133.82;90;ND + S2;Lokale Abblockung U6 nach ND.
+C91;1;1u;CL05A105KA5NQNC;0402;ASIC_1;B;36.95;132.02;90;ND + S2;Lokale Abblockung U6 nach ND.
+C92;1;1u;CL05A105KA5NQNC;0402;ASIC_1;B;36.95;130.22;90;ND + S2;Lokale Abblockung U6 nach ND.
+C93;1;1u;CL05A105KA5NQNC;0402;ASIC_1;B;36.95;128.42;90;ND + S2;Lokale Abblockung U6 nach ND.
+C119;1;1u;CL05A105KA5NQNC;0402;ASIC_1;B;36.95;120.54;180;ND + S2;Lokale Abblockung U6 nach ND.
+C120;1;1u;CL05A105KA5NQNC;0402;ASIC_1;B;36.95;121.68;180;ND + S2;Lokale Abblockung U6 nach ND.
+C121;1;1u;CL05A105KA5NQNC;0402;ASIC_1;B;53.05;120.54;0;ND + S2;Lokale Abblockung U6 nach ND.
+C126;1;1u;CL05A105KA5NQNC;0402;ASIC_1;B;53.05;121.68;0;ND + S2;Lokale Abblockung U6 nach ND.
+C61;1;330u/2V5;T520D337M2R5ATE007;CaseD;ASIC_1;B;45;136.5;0;ND + S2;Lokaler Puffer für U6. Im CAD gegenüber dem Zentrum versetzt, um die Vias freizuhalten.
+U18;1;TLV77308;TLV77308PDBVR;SOT235;ASIC_1;F;82.6;119.2;180;Vorlage + ND;Hilfsversorgung für U6. Eingang AUX5, Massebezug MID.
+U16;1;TLV77312;TLV77312PDBVR;SOT235;ASIC_1;F;82.6;123.2;180;Vorlage + ND;Hilfsversorgung für U6. Eingang AUX5, Massebezug MID.
+C136;1;1u;CL10A105KB8NNNC;0603;ASIC_1;F;85.65;119.2;90;Vorlage + ND;Hilfsversorgung für U6. Eingang AUX5, Massebezug MID.
+C137;1;1u;CL10A105KB8NNNC;0603;ASIC_1;F;79.55;119.2;90;Vorlage + ND;Hilfsversorgung für U6. Eingang AUX5, Massebezug MID.
+C134;1;1u;CL10A105KB8NNNC;0603;ASIC_1;F;85.65;123.2;90;Vorlage + ND;Hilfsversorgung für U6. Eingang AUX5, Massebezug MID.
+C135;1;1u;CL10A105KB8NNNC;0603;ASIC_1;F;79.55;123.2;90;Vorlage + ND;Hilfsversorgung für U6. Eingang AUX5, Massebezug MID.
+D4;1;1N4148W;1N4148W-7-F;SOD123;ASIC_1;F;82.5;114.3;0;S2;Kathode an EN_H. Die Sperrrichtung trennt das auf MID liegende EN_H von GPIO21 bei Low.
+R100;1;10k;RC0402FR-0710KL;0402;ASIC_1;F;80.85;116.5;-90;ND + S2;Rückstellung gegen lokalen Bezug MID.
+R101;1;1k;RC0402FR-071KL;0402;ASIC_1;F;53.4;127.85;0;ND + S2;Beschaltung nach ND.
+R102;1;1k;RC0402FR-071KL;0402;ASIC_1;F;53.4;124.46;0;ND + S2;Beschaltung nach ND.
+R103;1;1k;RC0402FR-071KL;0402;ASIC_1;F;53.4;123.62;0;ND + S2;Beschaltung nach ND.
+U27;1;XO 25 MHz;SX3M25.000E20F30THN;XO3225;ASIC_1;F;24;129;0;ND + S2;Eigener Takt für den zweiten Chip.
+C127;1;100n;CL05B104KO5NNNC;0402;ASIC_1;F;24;131.35;0;S2;Abblockung U27.
+U22;1;SGM8304;SGM8304YTS14G/TR;TSSOP14;Pegel;F;9;113.5;90;Vorlage + SGM + ND;Vierkanalverstärker an AUX5. Pin 1 links unten in Vorderansicht.
+R701;1;1k 0.1%;RT0402BRD071KL;0402;Pegel;F;7.2;118.1;90;S2 + ND;Kanal A des SGM8304, gleiche Nennwerte.
+R702;1;1k 0.1%;RT0402BRD071KL;0402;Pegel;F;6.2;118.1;90;S2 + ND;Kanal A des SGM8304, gleiche Nennwerte.
+R703;1;1k 0.1%;RT0402BRD071KL;0402;Pegel;F;5.2;118.1;90;S2 + ND;Kanal A des SGM8304, gleiche Nennwerte.
+R704;1;1k 0.1%;RT0402BRD071KL;0402;Pegel;F;4.2;118.1;90;S2 + ND;Kanal A des SGM8304, gleiche Nennwerte.
+R717;1;33R;RC0402FR-0733RL;0402;Pegel;F;16;115.9;0;ND + S2;Seriendämpfung am Ausgang A.
+R705;1;1k 0.1%;RT0402BRD071KL;0402;Pegel;F;10.8;118.1;90;S2 + ND;Kanal B des SGM8304, gleiche Nennwerte.
+R706;1;1k 0.1%;RT0402BRD071KL;0402;Pegel;F;11.8;118.1;90;S2 + ND;Kanal B des SGM8304, gleiche Nennwerte.
+R707;1;1k 0.1%;RT0402BRD071KL;0402;Pegel;F;12.8;118.1;90;S2 + ND;Kanal B des SGM8304, gleiche Nennwerte.
+R708;1;1k 0.1%;RT0402BRD071KL;0402;Pegel;F;13.8;118.1;90;S2 + ND;Kanal B des SGM8304, gleiche Nennwerte.
+R718;1;33R;RC0402FR-0733RL;0402;Pegel;F;16;114.3;0;ND + S2;Seriendämpfung am Ausgang B.
+R709;1;1k 0.1%;RT0402BRD071KL;0402;Pegel;F;10.8;108.9;-90;S2 + ND;Kanal C des SGM8304, gleiche Nennwerte.
+R710;1;1k 0.1%;RT0402BRD071KL;0402;Pegel;F;11.8;108.9;-90;S2 + ND;Kanal C des SGM8304, gleiche Nennwerte.
+R711;1;1k 0.1%;RT0402BRD071KL;0402;Pegel;F;12.8;108.9;-90;S2 + ND;Kanal C des SGM8304, gleiche Nennwerte.
+R712;1;1k 0.1%;RT0402BRD071KL;0402;Pegel;F;13.8;108.9;-90;S2 + ND;Kanal C des SGM8304, gleiche Nennwerte.
+R719;1;33R;RC0402FR-0733RL;0402;Pegel;F;16;112.7;0;ND + S2;Seriendämpfung am Ausgang C.
+R713;1;1k 0.1%;RT0402BRD071KL;0402;Pegel;F;7.2;108.9;-90;S2 + ND;Kanal D des SGM8304, gleiche Nennwerte.
+R714;1;1k 0.1%;RT0402BRD071KL;0402;Pegel;F;6.2;108.9;-90;S2 + ND;Kanal D des SGM8304, gleiche Nennwerte.
+R715;1;1k 0.1%;RT0402BRD071KL;0402;Pegel;F;5.2;108.9;-90;S2 + ND;Kanal D des SGM8304, gleiche Nennwerte.
+R716;1;1k 0.1%;RT0402BRD071KL;0402;Pegel;F;4.2;108.9;-90;S2 + ND;Kanal D des SGM8304, gleiche Nennwerte.
+R720;1;33R;RC0402FR-0733RL;0402;Pegel;F;16;111.1;0;ND + S2;Seriendämpfung am Ausgang D.
+R721;1;2k;RC0402FR-072KL;0402;Pegel;F;30;102.65;0;ND + S2;Beschaltung nach ND.
+C142;1;100n;CL05B104KO5NNNC;0402;Pegel;F;9;118.1;0;S2;Lokaler Bypass U22.
+C143;1;1u;CL05A105KA5NQNC;0402;Pegel;F;9;119.15;0;S2;Lokaler Bypass U22.
+C144;1;100n;CL05B104KO5NNNC;0402;Pegel;F;9;108.9;0;S2;HF-Rückweg an der Domänengrenze.
+U3;1;GSR809SZF;GSR809SZF;SOT23;Ethernet;F;45.05;4.95;0;Vorlage + GS;GSR809SZF mit Code ADAA. Aktiver Low-Reset für U2.37.
+C54;1;100n;CL05B104KO5NNNC;0402;Ethernet;F;47.22;5.43;-90;Vorlage + R1;Abblockung U3.
+R22;1;33R;RC0402FR-0733RL;0402;Ethernet;F;40.4;5.4;90;Vorlage + R1;Serienwiderstand zum W5500-Reset.
+U17;1;AT24C04C;AT24C04C-SSHM-T;SOIC8;Zusatzlogik;F;58.35;11.43;-90;Vorlage + R1;Adressen 0x50 und 0x51. WP fest an AUX5.
+C65;1;100n;CL05B104KO5NNNC;0402;Zusatzlogik;F;59.17;15.77;180;Vorlage + R1;Lokaler Bypass U17.
+Q1;1;2N7002;UMW 2N7002;SOT23;Zusatzlogik;F;60.05;4.8;0;Vorlage + UMW + AN10441;SCL zwischen 3V3 und EEPROM-Zweig an AUX5.
+Q2;1;2N7002;UMW 2N7002;SOT23;Zusatzlogik;F;63.65;7.53;0;Vorlage + UMW + AN10441;SDA zwischen 3V3 und EEPROM-Zweig an AUX5.
+R67;1;0R;RC0402JR-070RL;0402;Zusatzlogik;F;57.05;3.85;0;Vorlage + R1;Gemeinsame Gate-Brücke an 3V3. Nur mit Q1 und Q2 zusammen bestücken.
+R69;1;4k7;RC0402FR-074K7L;0402;Zusatzlogik;F;66.3;6.82;0;Vorlage + R1;Pull-up für SCL5.
+R70;1;4k7;RC0402FR-074K7L;0402;Zusatzlogik;F;66.3;7.9;0;Vorlage + R1;Pull-up für SDA5.

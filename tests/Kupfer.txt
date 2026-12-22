@@ -1,0 +1,11 @@
+U6: 93 Pads, 34 CORE, 29 MID im Innenfeld
+U21: 93 Pads, 34 MID, 29 GND im Innenfeld
+Via-Mitten innerhalb gleichnamiger SMD-Padrechtecke: 295 Treffer, U21: 68 U6: 67
+Weitere Bauteile: C1, C103, C119, C120, C121, C126, C134, C135, C136, C137, C138, C139, C140, C142, C144, C2, C21, C22, C23, C3, C301, C312, C313, C315, C322, C323, C325, C342, C39, C40, C41, C46, C47, C48, C49, C50, C51, C52, C54, C59, C60, C601, C602, C603, C61, C63, C65, C66, C67, C68, C78, C85, C87, C89, D1, D3, F2, FB1, L1, L2, R100, R103, R11, R12, R20, R211, R22, R324, R33, R340, R341, R343, R35, R600, R601, R602, R605, R606, R67, R69, R702, R703, R706, R707, R710, R711, R714, R715, R721, U101, U102, U17, U22, U24, U25, U26, U27, U3
+C69/C70/C75/C76 kleinster Padabstand 0.290 mm
+C79/C80/C81/C82 kleinster Padabstand 0.290 mm
+C94/C95/C98/C99 kleinster Padabstand 0.290 mm
+C90/C91/C92/C93 kleinster Padabstand 0.290 mm
+CORE: kleinste summierte Flächenbreite 92.14 mm bei Y 104.625 mm B.Cu=34.47 In2.Cu=57.67
+GND: kleinste summierte Flächenbreite 88.17 mm bei Y 104.625 mm In1.Cu=83.93 In4.Cu=4.24
+Nur Flächen im mittleren Abschnitt.

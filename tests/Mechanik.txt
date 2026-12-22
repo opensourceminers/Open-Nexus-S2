@@ -1,0 +1,11 @@
+219 Positionen, 252 Prüfkörper, keine unerwartete Überschneidung in den Modellgrenzen.
+C66 Abstand in Y bzw. negative Überdeckung zum VRM-Boden: 2.0
+C67 Abstand in Y bzw. negative Überdeckung zum VRM-Boden: 2.0
+C68 Abstand in Y bzw. negative Überdeckung zum VRM-Boden: 0.5
+C301 Abstand in Y bzw. negative Überdeckung zum VRM-Boden: 0.5
+L1 Abstand in Y bzw. negative Überdeckung zum VRM-Boden: 1.45
+L2 Abstand in Y bzw. negative Überdeckung zum VRM-Boden: 1.45
+U101 Abstand in Y bzw. negative Überdeckung zum VRM-Boden: -5.0
+U102 Abstand in Y bzw. negative Überdeckung zum VRM-Boden: -5.0
+LILYGO · 24 Achsen, größte Abweichung im CAD nach Ausrichtung 0.0004 mm
+252 gültige STEP-Volumenkörper einschließlich Träger. Gesamtgrenzen (-1.35, -165.0, -4.7, 90.7934, 0.0346, 20.0)

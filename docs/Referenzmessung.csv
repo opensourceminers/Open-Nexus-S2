@@ -1,0 +1,9 @@
+﻿Messgröße am Referenzgerät;Wert;Einheit;Letzte 25 min des Dauerlaufs am 11.12.2026
+Hashrate gesamt;11,04;TH/s;Mittel aus 300 Gesamtwerten nach Medianfilter über fünf Messungen
+BM1373 1;5,514;TH/s;Mittel aus 300 Einzelwerten
+BM1373 2;5,525;TH/s;Mittel aus 300 Einzelwerten
+Leistung am Reglerausgang;163,3;W;Mittel aus 750 Telemetriewerten
+Strom am Reglerausgang;69,8;A;Mittel aus 750 Telemetriewerten
+Eingangsspannung;11,84;V;Mittel aus 750 Telemetriewerten
+Temperatur nahe ASIC;60,3;°C;Maximum aus 147 API-Werten
+Reglertemperatur intern;83;°C;Maximum aus 147 API-Werten

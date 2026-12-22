@@ -1,0 +1,15 @@
+*.kicad_prl
+*.kicad_sch-bak
+*.kicad_pcb-bak
+*-backups/
+**/~*
+*.lck
+*.tmp
+*.log
+__pycache__/
+*.pyc
+build/
+sdkconfig
+sdkconfig.old
+.DS_Store
+Thumbs.db
